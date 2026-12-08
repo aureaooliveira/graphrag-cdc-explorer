@@ -718,3 +718,17 @@ análise qualitativa** do que cada modalidade recupera e envia ao modelo.
 | 15/10/2026 | Monografia reorientada: PoC como ferramenta de análise qualitativa (cap. 6); avaliação comparativa como trabalho futuro |
 | 18/10/2026 | Revisão da monografia: peso das relações, DRIFT × documentação, apêndice de defeitos, novas figuras e análise do grafo; cores do grafo corrigidas no frontend |
 | 19/10/2026 | Monografia em 85 páginas, sem apêndices; `docs/observacoes-implementacao.md` |
+
+### 17.4 Revisão do orientador (versão para a banca)
+
+- Cap. 1: novo parágrafo sobre indexação/consulta em RAG com a Figura "Visão geral de um sistema de RAG" (caixas genéricas: Documentos → Indexação → Base indexada; Pergunta → Recuperação → Contexto + pergunta → LLM → Resposta); citação da DRIFT; "importância desta investigação"; objetivos citam as modalidades de forma genérica; objetivo da taxonomia explica o termo.
+- Cap. 2 (2.7.3): trabalhos de João Alberto de Oliveira Lima — Lima (2024, arXiv:2411.07739), Lima (2025, arXiv:2504.10508) e Fernandes et al. (2026, arXiv:2610.18622) — e relação com as escolhas deste trabalho.
+- Cap. 4: seção 4.6 explica para que serve a taxonomia antes da tabela; 4.2.1 cita Fernandes et al. (2026) para o registro por artigo; Needspace antes da Listagem 4.2.
+- Bibliografia: autor "MICROSOFT RESEARCH" (antes saía "RESEARCH, M."); 3 novas referências.
+- Resultado: 87 páginas, compilação limpa.
+
+### 17.5 Ajustes visuais do frontend (dez/2026)
+
+- `app/frontend/index.html`: título da aba do navegador trocado de "frontend" (padrão do Vite) para "GraphRAG · CDC"; `lang="pt-BR"`.
+- `app/frontend/public/favicon.svg`: o ícone padrão do Vite (raio roxo) foi substituído por um ícone simples de grafo (quatro nós ligados), nas cores do projeto.
+- Requer `docker compose up -d --build frontend`.
